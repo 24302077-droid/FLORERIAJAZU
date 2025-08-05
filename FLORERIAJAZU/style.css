@@ -1,0 +1,77 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background: #fff0f5;
+}
+header {
+    position: sticky;
+    top: 0;
+    background: pink;
+    padding: 10px 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+.nav-links a {
+    text-decoration: none;
+    color: black;
+}
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: #ffe4e1;
+}
+.catalogo {
+    padding: 40px 20px;
+    background: #fff;
+}
+.flores {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+.flor {
+    background: #ffe4f0;
+    border-radius: 10px;
+    padding: 10px;
+    width: 150px;
+    text-align: center;
+}
+.flor img {
+    width: 100%;
+    border-radius: 10px;
+}
+.carrusel, .personaliza, .contacto {
+    padding: 40px 20px;
+}
+.slider {
+    display: flex;
+    overflow-x: scroll;
+    gap: 10px;
+}
+.slider img {
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+}
+form input, form textarea {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+}
+footer {
+    background: #ffc0cb;
+    text-align: center;
+    padding: 10px;
+}

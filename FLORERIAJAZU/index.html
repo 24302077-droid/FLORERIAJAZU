@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>JAZU - Florería</title>
+<link href="style.css" rel="stylesheet"/>
+<script defer="" src="script.js"></script>
+</head>
+<body>
+<header>
+<nav>
+<div class="logo">🌸 JAZU</div>
+<ul class="nav-links">
+<li><a href="#">Inicio</a></li>
+<li><a href="#catalogo">Catálogo</a></li>
+<li><a href="#contacto">Contacto</a></li>
+<li><a href="#registro">Registro</a></li>
+</ul>
+</nav>
+</header>
+<section class="hero">
+<h1>Bienvenido a Florería JAZU</h1>
+<p>Las flores más frescas para cada ocasión</p>
+</section>
+<section class="catalogo" id="catalogo">
+<h2>Catálogo de flores</h2>
+<div class="flores">
+<div class="flor"><img src="img/rosa.png"/><h3>Rosa</h3><p>La rosa es símbolo de amor y belleza. Perfecta para ocasiones románticas.</p><h3>Rosa</h3><p>Elegante y romántica</p><span>$25</span></div>
+<div class="flor"><img src="img/girasol.png"/><h3>Girasol</h3><p>El girasol representa felicidad y energía. Ideal para alegrar cualquier espacio.</p><h3>Girasol</h3><p>Brillante y alegre</p><span>$22</span></div>
+<div class="flor"><img src="img/margarita.png"/><h3>Margarita</h3><p>Sencilla y encantadora, la margarita simboliza pureza e inocencia.</p><h3>Margarita</h3><p>Simple y bella</p><span>$20</span></div>
+<div class="flor"><img src="img/lirio.png"/><h3>Lirio</h3><p>El lirio es elegante y refinado, usado en ocasiones formales o de respeto.</p><h3>Lirio</h3><p>Fino y perfumado</p><span>$20</span></div>
+<div class="flor"><img src="img/clavel.png"/><h3>Clavel</h3><p>Fuerte y colorido, el clavel es versátil para muchas celebraciones.</p><h3>Clavel</h3><p>Tradicional y colorido</p><span>$20</span></div>
+<div class="flor"><img src="img/tulipan.png"/><h3>Tulipán</h3><p>Símbolo de amor perfecto, muy popular en primavera.</p><h3>Tulipán</h3><p>Moderno y elegante</p><span>$20</span></div>
+</div>
+</section>
+<section class="carrusel">
+<h2>Tipos de ramos</h2>
+<div class="slider">
+<img src="img/ramo1.png"/>
+<img src="img/ramo2.png"/>
+<img src="img/ramo3.png"/>
+<img src="img/ramo4.png"/>
+<img src="img/ramo5.png"/>
+</div>
+</section>
+<section class="personaliza">
+<h2>Arma tu propio ramo</h2>
+<form id="ramoForm">
+<label><input type="checkbox" value="25"/> Rosa ($25)</label>
+<label><input type="checkbox" value="22"/> Girasol ($22)</label>
+<label><input type="checkbox" value="20"/> Margarita ($20)</label>
+<label><input type="checkbox" value="20"/> Lirio ($20)</label>
+<label><input type="checkbox" value="20"/> Clavel ($20)</label>
+<label><input type="checkbox" value="20"/> Tulipán ($20)</label>
+<br/><br/>
+<button onclick="calcularPrecio()" type="button">Calcular precio</button><button onclick="pagar()">Pagar</button>
+<p>Total: $<span id="total">0</span></p>
+</form>
+</section>
+<section class="contacto" id="contacto">
+<h2>Contacto</h2>
+<form>
+<input placeholder="Nombre" type="text"/>
+<input placeholder="Correo" type="email"/>
+<textarea placeholder="Mensaje"></textarea>
+<button type="submit">Enviar</button>
+</form>
+</section>
+<footer>
+<p>© 2025 Florería JAZU - Todos los derechos reservados</p>
+</footer>
+</body>
+</html>
